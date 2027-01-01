@@ -1,0 +1,7 @@
+site_name: Journal AI Policy Tracker (2026)
+site_description: Source-linked summary of 13 publisher and academic AI-image & peer-review policies.
+repo_url: https://github.com/drrabbitai/journal-ai-policy-tracker
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
