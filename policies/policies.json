@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "last_reviewed": "2026-12-26",
+  "interactive_reference": "https://yila.ai/publications#check",
+  "disclaimer": "Informational summary of public primary sources. Does not imply endorsement or approval of any tool by any publisher.",
+  "policies": [
+    {
+      "id": "elsevier",
+      "name": "Elsevier",
+      "category": "international_publisher",
+      "policy_updates": ["2026-06", "2026-12"],
+      "explanatory_diagrams": "conditionally_allowed_with_caption_and_disclosure",
+      "data_plots": "reproducible_from_underlying_data_disclose_tool_version_developer",
+      "primary_research_images": "prohibited_no_creation_or_brightness_contrast_alteration",
+      "graphical_abstracts": "ban_general_purpose_genai_allow_dedicated_scientific_tools_with_publishing_license_and_caption_credit",
+      "peer_review_rebuttals": "check_confidentiality_policy",
+      "primary_url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals"
+    },
+    {
+      "id": "cell-press",
+      "name": "Cell Press",
+      "category": "international_publisher",
+      "policy_updates": ["2026"],
+      "explanatory_diagrams": "check_per_journal",
+      "data_plots": "check_per_journal",
+      "primary_research_images": "check_per_journal",
+      "graphical_abstracts": "ban_general_purpose_genai_allow_scientific_tool_features_must_differ_from_in_article_figures_no_data_items_biorender_template_license",
+      "peer_review_rebuttals": "check_per_journal",
+      "primary_url": "https://www.cell.com/pb-assets/journals/trends/GA_guide.pdf"
+    },
+    {
+      "id": "science-aaas",
+      "name": "Science (AAAS)",
+      "category": "international_publisher",
+      "policy_updates": ["2026-09"],
+      "explanatory_diagrams": "not_allowed_without_editor_exception_no_blanket_roadmap_exemption",
+      "data_plots": "disclose_visualization_edits_in_acknowledgments_code_changes_in_methods",
+      "primary_research_images": "prohibited",
+      "graphical_abstracts": "check_editor_and_journal_policy",
+      "peer_review_rebuttals": "not_allowed_to_paste_peer_review_reports_into_llms",
+      "primary_url": "https://www.science.org/content/page/science-journals-editorial-policies"
+    },
+    {
+      "id": "springer-nature",
+      "name": "Springer Nature",
+      "category": "international_publisher",
+      "policy_updates": ["2026"],
+      "explanatory_diagrams": "verifiable_credited_sources_or_author_drafts_plus_human_review_and_disclosure_no_prompt_only",
+      "data_plots": "reproducible_from_real_data_with_disclosure",
+      "primary_research_images": "prohibited_prompt_only_not_allowed",
+      "graphical_abstracts": "check_target_journal_and_disclosure_rules",
+      "peer_review_rebuttals": "check_confidentiality_policy",
+      "primary_url": "https://www.nature.com/nature-portfolio/editorial-policies/ai"
+    },
+    {
+      "id": "wiley",
+      "name": "Wiley",
+      "category": "international_publisher",
+      "primary_url": "https://authorservices.wiley.com/ethics-guidelines/index.html"
+    },
+    {
+      "id": "acs",
+      "name": "ACS",
+      "category": "international_publisher",
+      "primary_url": "https://publish.acs.org/publish/publishing_policies"
+    },
+    {
+      "id": "taylor-francis",
+      "name": "Taylor & Francis",
+      "category": "international_publisher",
+      "primary_url": "https://authorservices.taylorandfrancis.com/editorial-policies/defining-authorship-research-misconduct/"
+    },
+    {
+      "id": "ieee",
+      "name": "IEEE",
+      "category": "international_publisher",
+      "primary_url": "https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/"
+    },
+    {
+      "id": "plos",
+      "name": "PLOS",
+      "category": "international_publisher",
+      "primary_url": "https://journals.plos.org/plosone/s/ethical-publishing-practice"
+    },
+    {
+      "id": "frontiers",
+      "name": "Frontiers",
+      "category": "international_publisher",
+      "primary_url": "https://www.frontiersin.org/guidelines/policies-and-publication-ethics"
+    },
+    {
+      "id": "mdpi",
+      "name": "MDPI",
+      "category": "international_publisher",
+      "primary_url": "https://www.mdpi.com/ethics"
+    },
+    {
+      "id": "china-istic-aigc-4.0",
+      "name": "China ISTIC AIGC Boundary Guide 4.0",
+      "category": "national_guideline",
+      "policy_updates": ["2026-11-27"],
+      "graphical_abstracts": "conditionally_allowed_replaces_v3_blanket_ban_requires_journal_permission_human_review_disclosure",
+      "qualitative_research": "prohibits_replacing_real_human_interviewees_with_aigc",
+      "primary_url": "https://journals.csu.edu.cn/news-detail/3031"
+    },
+    {
+      "id": "china-grad-ed-2026",
+      "name": "China Graduate Education Society Guideline (2026-05-14)",
+      "category": "national_guideline",
+      "policy_updates": ["2026-05-14"],
+      "ai_declaration_items": [
+        "tool_name",
+        "version",
+        "official_url",
+        "specific_purpose",
+        "research_stage",
+        "parameters",
+        "human_verification_process"
+      ],
+      "primary_url": "https://gradschool.ustc.edu.cn/static/upload/article/file/1779088544462/1779088544462-671405.pdf"
+    }
+  ]
+}
