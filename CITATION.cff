@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this structured policy tracker, please cite it as below."
+type: dataset
+title: "Journal AI Policy Tracker (2026): 13 Publisher & Academic AI-Image Rules"
+version: 0.1.0
+date-released: 2026-12-26
+license: MIT
+authors:
+  - alias: "drrabbitai"
+    name: "Dr Rabbit"
+url: "https://github.com/drrabbitai/journal-ai-policy-tracker"
+keywords:
+  - academic publishing
+  - generative ai policy
+  - scientific figures
+  - graphical abstract
+  - peer review disclosure
